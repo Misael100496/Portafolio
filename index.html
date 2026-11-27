@@ -82,7 +82,7 @@
                     <div class="row">
                         <div class="row g-4 mb-4">
                             <div class="col-6 ">
-                                <div class="card" style="width: 30rem;">
+                                <div class="card    text-bg-info" style="width: 30rem;">
                                     <img src="imagenes/logo_transparente.png" class="card-img-top" id="bipbippapel">
                                     <div class="card-body">
                                         <h4>Bip Bip Papel-Ecommerse</h4>
@@ -91,7 +91,7 @@
                                             personalizados que combinan artículos de papelería premium, presentación
                                             elegante y
                                             opciones de personalización en una sola experiencia de compra digital.
-                                            <span id="mas-texto" style="display: none;">
+                                            <span id="texto-extra" style="display: none;">
                                                 Las personas que desean realizar un obsequio distintivo pueden
                                                 enfrentarse a una oferta
                                                 fragmentada,
@@ -111,23 +111,19 @@
                                                 mismas.
                                                 Como resultado fue una mejor organización y desempeño del proyecto.
                                             </span>
-                                            <a href="#"
-                                                onclick="document.getElementById('mas-texto').style.display='inline'; this.style.display='none'; return false;">
+                                            <a href="#" class="text-white text-decoration-none"  id="btn-leer" onclick="alternarTexto(event)">
                                                 Leer más
                                             </a>
                                         </p>
-                                        <a href="https://github.com/DanielMirandaAyalaDev/BipBipPapel"><img
-                                                src="imagenes/github.png">Ver
+                                        <a href="https://github.com/DanielMirandaAyalaDev/BipBipPapel" class="text-white text-decoration-none"><img
+                                                src="imagenes/github.png" >Ver
                                             código fuente </a>
-
-
-                                            <a href="#"><img
-                                                src="imagenes/pagina.png">Echale un vistazo </a>
+                                        <a href="#" class="text-white text-decoration-none"><img src="imagenes/pagina.png" >Echale un vistazo </a>
                                     </div>
                                 </div>
                             </div>
                             <div class="col-6 ">
-                                <div class="card" style="width: 35rem;">
+                                <div class="card text-bg-info" style="width: 35rem;">
                                     <img src="imagenes/hackashoes.png" id="hackashoes">
                                     <div class="card-body">
                                         <h4>Hackaton: Hackashoes (Landing Page)</h4>
@@ -144,39 +140,41 @@
                                                 mediante una organización por equipo y aplicando conocimientos frontend
                                                 durante este hackaton, como resultado se
                                                 realizó la página web a tiempo y en forma.</span>
-                                            <a href="#"
-                                                onclick="document.getElementById('mas-texto-hack').style.display='inline'; this.style.display='none'; return false;">
+                                            <a href="#" class="text-white text-decoration-none" id="btn-leer2" onclick="alternarTexto2(event)">
                                                 Leer más
                                             </a>
                                         </p>
-                                        <a href="https://github.com/Misael100496/Hackashoes"><img
+                                        <a href="https://github.com/Misael100496/Hackashoes" class="text-white text-decoration-none"><img
                                                 src="imagenes/github.png">Ver código fuente </a>
 
-                                                 <a href="https://misael100496.github.io/Hackashoes/"><img
+                                        <a href="https://misael100496.github.io/Hackashoes/" class="text-white text-decoration-none"><img
                                                 src="imagenes/pagina.png">Echale un vistazo </a>
                                     </div>
                                 </div>
                             </div>
                             <div class="row g-4 mb-4">
                                 <div class="col-6 ">
-                                    <div class="card" style="width: 30rem;">
-                                        <img src="imagenes/brackend.png" id="backend">
+                                    <div class="card text-bg-info" style="width: 30rem;">
+                                        <img src="imagenes/Agenda.png" id="backend">
                                         <div class="card-body">
-                                            <h4>Hackaton 2: BackEnd</h4>
-                                            <p>Hackaton dedicado al backend en el cual se desarrollo una app usando
-                                                tecnologias como Java y
-                                                Soringboot</p>
-                                            <a href="#"><img src="imagenes/github.png">Ver código fuente </a>
-
-                                              <a href="#"><img
-                                                src="imagenes/pagina.png">Echale un vistazo </a>
+                                            <h4>Hackaton 2: Agenda Virtual BackEnd</h4>
+                                            <p>En este hackathon se realizo la planeación, organización y creación de una Agenda virtual realizada en Java
+                                                <span id="mas-texto-hack2" style="display: none;">al crear una clase llamada Agenda 
+                                               con las funcionalidades principales como Agregar, Consultar, Actualizar y eliminar a un
+                                                Contacto la cual esta conformada por Nombre, Apellido, y número de télefono, teniendo en cuenta el tiempo y algunas validaciones.</span>
+                                            <a href="#" class="text-white text-decoration-none" id="btn-leer3" onclick="alternarTexto3(event)" >
+                                                Leer más
+                                            </a>
+                                            </p>
+                                            <a href="https://github.com/aztrax369i/Agenda-Hackathon-GenMex" class="text-white text-decoration-none"><img src="imagenes/github.png">Ver código fuente </a>
+                                            <a href="#" aria-disabled="false" class="text-white text-decoration-none"><img src="imagenes/pagina.png" >Echale un vistazo </a>
                                         </div>
                                     </div>
                                 </div>
 
 
                                 <div class="col-6">
-                                    <div class="card" style="width: 35rem;">
+                                    <div class="card text-bg-info" style="width: 35rem;">
                                         <img src="imagenes/Gestor.png" id="gestion">
                                         <div class="card-body">
                                             <h4>Gestor de tareas(Página Estática)</h4>
@@ -195,17 +193,16 @@
                                                     dentro de git esta organización me permitió terminarla en tiempo y
                                                     forma y lo más
                                                     importante manejar y practicar comandos git.</span>
-                                                <a href="#"
-                                                    onclick="document.getElementById('mas-texto-gestion').style.display='inline'; this.style.display='none'; return false;">
+                                                <a href="#" class="text-white text-decoration-none" id ="btn-leer4" onclick="alternarTexto4(event)">
                                                     Leer más
                                                 </a>
                                             </p>
-                                            <a href="https://github.com/Misael100496/GestionadorTareas"><img
+                                            <a href="https://github.com/Misael100496/GestionadorTareas" class="text-white text-decoration-none"><img
                                                     src="imagenes/github.png">Ver
                                                 código fuente </a>
 
-                                                 <a href="https://misael100496.github.io/GestionadorTareas/"><img
-                                                src="imagenes/pagina.png">Echale un vistazo </a>
+                                            <a href="https://misael100496.github.io/GestionadorTareas/" class="text-white text-decoration-none"><img
+                                                    src="imagenes/pagina.png">Echale un vistazo </a>
                                         </div>
                                     </div>
                                 </div>
@@ -213,7 +210,7 @@
 
                                 <div class="row g-4 mb-4">
                                     <div class="col-6">
-                                        <div class="card" style="width: 30rem;">
+                                        <div class="card text-bg-info" style="width: 30rem;">
                                             <img src="..." class="card-img-top" alt="...">
                                             <div class="card-body">
                                                 <h5 class="card-title">Proximanente nuevo proyecto</h5>
@@ -224,13 +221,13 @@
                                         </div>
                                     </div>
                                     <div class="col-6">
-                                        <div class="card" style="width: 35rem;">
+                                        <div class="card text-bg-info" style="width: 35rem;">
                                             <img src="..." class="card-img-top" alt="...">
                                             <div class="card-body">
                                                 <h5 class="card-title">Proximanente nuevo proyecto</h5>
                                                 <p class="card-text">Some quick example text to build on the card title
                                                     and make up the bulk of the card’s content.</p>
-                                                <a href="#" class="btn btn-primary disabled">Ver código fuente</a>
+                                                <a href="#" class="btn btn-primary disabled text-white text-decoration-none">Ver código fuente</a>
                                             </div>
                                         </div>
                                     </div>
@@ -254,19 +251,22 @@
 
                 <div class="row g-4 mb-4">
                     <div class="col-12 col-md-6 col-lg-4">
-                        <div class="card text-bg-primary" style="width: 18rem;">
+                        <div class="card text-bg-primary" style="width: 18rem; height: 18rem;">
                             <div class="card-body">
                                 <h5 class="card-title">Ingeniería de software (con cédula)</h5>
                                 <p class="card-text">Universidad tecnológica de Técamac (Agosto 2014-Agosto 2018).</p>
-                                <p>Desarrollador de software</p>
+                                <p>Ingenniera en tecnologías de la iformación y la comunicación(TICS)</p>
                             </div>
                         </div>
                     </div>
                     <div class="col-12 col-md-6 col-lg-4">
-                        <div class="card text-bg-primary" style="width: 18rem;">
-                            <div class="card-body">
+                        <div class="card text-bg-primary" style="width: 18rem; height: 18rem;">
+                            <div class="card-body " >
                                 <h5 class="card-title">Desarrollador Fullstack</h5>
-                                <p class="card-text">Generation México</p>
+                                <p class="card-text">Generation México, (septiembre 2026- Diciembre 2026)</p>
+                                <p>Desarrollador Java Fullstack Jr</p>
+
+
                             </div>
                         </div>
                     </div>
@@ -415,27 +415,34 @@
                     <h3 id="informacionh3">Contacto</h3>
 
                     <!--Creacion de formulario para contacto-->
-                    <form>
+                    <form class="row g-3" action="https://formspree.io/f/xjywzlan" method="post" id="formularioContacto">
                         <div class="mb-3 ">
                             <p class="link-light">Quieres colaborar conmigo, ponte en contacto dejandome un mensaje.</p>
-                            <label for="inputName" class="form-label link-light">Nombre</label>
+                            <label for="inputName" class="form-label link-light">Nombre completo</label>
                             <input type="text" class="form-control" id="inputNombre" aria-describedby="Name"
-                                placeholder="Nombre">
+                                placeholder="Nombre" required name="nombre">
                         </div>
                         <div class="mb-3">
-                            <label for="exampleInputEmail1" class="form-label link-light">Email</label>
+                            <label for="inputEmail" class="form-label link-light">Email</label>
                             <input type="email" class="form-control" id="InputEmail1" aria-describedby="emailHelp"
-                                placeholder="example@gmail.com">
+                                placeholder="example@gmail.com" required name="email">
                             <div id="emailHelp" class="form-text link-light">Nunca se compartira tu email con nadie más.
                             </div>
                         </div>
-                        <div class="mb-3 form-check">
-                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <div class="mb-3">
+                            <label for="inputArea" class="form-label link-light">Mensaje</label>
+                            <textarea  rows="4" cols="40" class="form-control" id="inputMensaje" aria-describedby="mensaje"
+                                placeholder="Escribe tu mensaje aquí" required name="mensaje"></textarea>
+                            </div>
+                         <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="checkTerminos" required>
                             <label class="form-check-label link-light" for="exampleCheck1">Términos y
                                 condiciones</label>
                         </div>
-                        <button type="submit" class="btn btn-primary">Enviar</button>
+                        
+                        <button type="submit" class="btn btn-primary" class="btn">Enviar</button>        
                     </form>
+                     <div class="alert  alert-dismissible fade show" role="alert" id="alertaCorrecta"></div>
                 </div>
             </div>
         </div>
@@ -448,7 +455,11 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
         </script>
-
+    <!--
+        <script src="js/script.js"></script>
+        -->
+        -
+        <script src="js/scriptInfo.js"></script>
 </body>
 
 </html>

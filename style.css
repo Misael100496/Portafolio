@@ -1,5 +1,6 @@
 body{
 background-color: #D1E7FF;
+
 }
 section {
     scroll-margin-top: 80px; /* Ajusta este valor a la altura de tu barra de navegación */
@@ -108,4 +109,8 @@ footer {
 
 #misaelvivivanli{
     color: white;
+}
+
+#alertaCorrecta{
+    background-color: #27408b;
 }
